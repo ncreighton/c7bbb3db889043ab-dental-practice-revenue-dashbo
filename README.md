@@ -1,0 +1,2 @@
+# c7bbb3db889043ab-dental-practice-revenue-dashbo
+The dental practice tool you'd build yourself — if you had the time.  Integrates seamlessly into your VS Code workflow — keyboard shortcuts included. Compatible with Remote SSH, WSL, Dev Containers, and GitHub Codespaces.  ## What's Included  - Dental Practice Revenue Dashboard And Analytics — fully configured and ready to use - Integrated directly
